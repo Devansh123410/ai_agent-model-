@@ -1,0 +1,25 @@
+{
+  "name": "ai-productivity-agent",
+  "version": "1.0.0",
+  "description": "LangGraph-based AI Personal Productivity Agent for task planning and scheduling",
+  "transport": {
+    "type": "http",
+    "url": "http://localhost:3333/run"
+  },
+  "tools": [
+    {
+      "name": "run_productivity_agent",
+      "description": "Accepts natural language input and manages tasks, scheduling, and conversation",
+      "input_schema": {
+        "type": "object",
+        "properties": {
+          "input": {
+            "type": "string",
+            "description": "User message or task request"
+          }
+        },
+        "required": ["input"]
+      }
+    }
+  ]
+}

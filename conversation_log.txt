@@ -1,0 +1,26 @@
+Human: Schedule a 2hrs coding session
+AI: {'intent': 'schedule', 'task': 'coding session', 'duration': 120}
+
+---
+Human: Hello, can you help me?
+AI: {'intent': 'chat', 'task': None, 'duration': None}
+
+---
+Human: Hello, can you help me?
+AI: {'intent': 'chat', 'task': None, 'duration': None}
+
+---
+Human: Schedule a 2 hour coding session after lunch
+AI: {'intent': 'schedule', 'task': 'coding session', 'duration': 120}
+
+---
+Human: hello!
+AI: {'intent': 'chat', 'task': None, 'duration': None}
+
+---
+Human: hello!
+
+---
+Human: Schedule a 2 hour coding session after lunch
+
+---
